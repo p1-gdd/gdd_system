@@ -1,3 +1,10 @@
+gdd-system (0.0.10) unstable; urgency=medium
+
+  * packages: add `debconf-doc` documentation
+  * packages: remove `devhelp` dependency
+
+ -- Gregory DAVID <gdd@p1sec.com>  Mon, 21 Dec 2026 13:26:12 +0100
+
 gdd-system (0.0.9) unstable; urgency=medium
 
   * packages: add `python3-jsonschema` package
